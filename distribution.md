@@ -1,27 +1,8 @@
-# Distribution checklist
+# Distribution
 
-Nothing below has been done. URLs are intentionally not filled in; add them only after each step is real.
+[Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Online viewer](https://mr-arbab.github.io/agent-handoff-kit/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md)
 
-## GitHub
-- [ ] Create public repo; push `main` (the local handoff output in `handoff/` is gitignored)
-- [ ] Add description, topics (`claude-code`, `codex`, `agent-handoff`), MIT license detected
-- [ ] Tag `v0.1.0`; create release notes from README limitations section
-- [ ] Run `npm test` on a clean clone (Node 20 and current LTS)
-
-## GitHub Pages
-- [ ] Settings → Pages → deploy from `main` / `/docs`
-- [ ] Open the live URL; load demo, import `examples/session.json`, copy, export
-- [ ] Real-browser check (desktop + mobile width); confirm no network requests in DevTools
-- [ ] Update README with the verified Pages URL
-
-## skills.sh
-- [ ] Confirm current submission process on skills.sh
-- [ ] Submit `skills/agent-handoff/SKILL.md` (frontmatter valid, ≤350 words)
-- [ ] Verify it installs and loads in Claude Code and Codex
-
-## PhynixClub
-- [ ] Publish `publication.md` as an article (add real repo and tool URLs)
-- [ ] Add the tool to PhynixClub Explore
-- [ ] Add the article and tool pages to the Sitemap
-- [ ] Add the article to the RSS feed; validate the feed
-- [ ] Check canonical URLs and social preview
+- GitHub Pages serves `main` from `/docs`. The public HTML, JavaScript and CSS match the local viewer.
+- The project owner reported passing Chrome checks for rendering, the synthetic demo, valid and invalid JSON imports, Markdown, both continuation prompts, the context budget indicator and JSON export, with no blocking console errors.
+- [skills.sh listing](https://skills.sh/mr-arbab/agent-handoff-kit/agent-handoff) verified once without installing the skill.
+- PhynixClub Explore Resource publication and sitemap and RSS verification are pending. The Resource copy is in `publication.md`.

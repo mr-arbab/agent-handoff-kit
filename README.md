@@ -2,6 +2,8 @@
 
 **Start in Claude. Continue in Codex.** A small, evidence-based toolkit by [PhynixClub](https://joinphynixclub.com) for moving work between coding agents without rediscovering the repository. Node 20+, zero dependencies, zero AI APIs, no telemetry.
 
+[Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Online viewer](https://mr-arbab.github.io/agent-handoff-kit/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md)
+
 ## Quick start
 
 ```sh
@@ -49,7 +51,7 @@ Input fields (`examples/session.json`): `objective`, `completed[{text,evidence}]
 - Evidence is what you recorded. The toolkit never infers completed work or passing tests; missing evidence is marked unverified, and recorded evidence is not independently checked.
 - Secret detection is heuristic and incomplete. Review output before sharing.
 - Markdown budget is characters (default 4,000, max 8,000), not tokens. Over-budget input is rejected, not truncated. No token or usage-saving claims are made.
-- The browser tool was verified by static asset checks only; see `publication.md`/release notes for browser status.
+- The project owner manually verified the browser workflow in Chrome. The deployed viewer HTML, JavaScript and CSS match the checked local version.
 
 ## License
 

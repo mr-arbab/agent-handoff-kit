@@ -46,4 +46,6 @@ The wiring step is flagged as unverified instead of being passed along as fact. 
 
 Staleness checks compare metadata only and cannot catch every content change. Secret scanning is heuristic. We make no claims about token counts or usage savings; the benefit is a smaller, clearer starting point with explicit evidence.
 
-Try the browser builder (static, local-only) or the CLI. Source: the project repository (link to be added after publication). By PhynixClub, https://joinphynixclub.com.
+[Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Online viewer](https://mr-arbab.github.io/agent-handoff-kit/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md)
+
+Built by [PhynixClub](https://joinphynixclub.com). MIT licensed.
