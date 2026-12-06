@@ -1,0 +1,21 @@
+:root{--sky:#9CDAF9;--ember:#FD5603;--bg:#0f1418;--panel:#161d23;--ink:#e8eef2;--mute:#8fa1ad;--line:#26323b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:2px solid var(--sky)}
+header strong{color:var(--sky)} .tag{color:var(--mute);margin-left:8px} .by a{color:var(--ember);text-decoration:none}
+.note{margin:12px 20px;color:var(--mute)} .note.small{font-size:12px;margin:8px 0}
+main{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:0 20px 40px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+label{display:block;margin:10px 0 0;font-weight:600} label small{font-weight:400;color:var(--mute);margin-left:6px}
+textarea,input,select{width:100%;margin-top:4px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px;font:13px ui-monospace,Menlo,monospace}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--sky)}
+fieldset{margin-top:14px;border:1px solid var(--line);border-radius:6px} legend{color:var(--sky);padding:0 6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-top:8px} .row>label{flex:1;min-width:140px}
+button,.btn{background:var(--panel);color:var(--ink);border:1px solid var(--sky);border-radius:6px;padding:7px 12px;cursor:pointer;font:inherit;display:inline-block;width:auto;margin:0}
+button:hover,.btn:hover{background:var(--sky);color:#0f1418} button:focus-visible,.btn:focus-within{outline:2px solid var(--ember)}
+.badge{padding:3px 12px;border-radius:99px;font-weight:700;background:var(--line)}
+.badge.valid{background:var(--sky);color:#0f1418}.badge.incomplete{background:#e9b949;color:#0f1418}.badge.stale,.badge.invalid{background:var(--ember);color:#0f1418}
+.meter{height:8px;background:var(--line);border-radius:4px;margin:8px 0;overflow:hidden}#budget{height:100%;width:0;background:var(--sky)}#budget.over{background:var(--ember)}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px;white-space:pre-wrap;word-break:break-word;max-height:360px;overflow:auto;font:12px/1.5 ui-monospace,Menlo,monospace}
+h2{font-size:14px;color:var(--sky);margin:16px 0 4px} ul{padding-left:20px;margin:8px 0} li.err{color:var(--ember)} li.warn{color:#e9b949} li.ok{color:var(--sky)}

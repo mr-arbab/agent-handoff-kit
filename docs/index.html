@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Agent Handoff Builder &amp; Validator — PhynixClub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div><strong>Agent Handoff Kit</strong> <span class="tag">Start in Claude. Continue in Codex.</span></div>
+  <div class="by"><a href="https://joinphynixclub.com">PhynixClub</a> · v0.1.0</div>
+</header>
+<p class="note">Runs entirely in your browser. Nothing is uploaded. This page does <b>not</b> inspect your repository: enter or import Git metadata yourself (or use the CLI to collect it). Never paste secrets.</p>
+<main>
+  <section id="form">
+    <div class="row">
+      <button id="demo" type="button">Load synthetic demo</button>
+      <label class="btn">Import JSON <input id="import" type="file" accept="application/json,.json" hidden></label>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <label>Objective <textarea id="objective" rows="2"></textarea></label>
+    <label>Completed work <small>one per line: <code>text | evidence</code> (no evidence = unverified)</small><textarea id="completed" rows="3"></textarea></label>
+    <label>Technical decisions <small>one per line</small><textarea id="decisions" rows="2"></textarea></label>
+    <label>Test evidence <small>one per line: <code>command | pass/fail/not-run | evidence</code></small><textarea id="tests" rows="3"></textarea></label>
+    <label>Blockers <small>one per line</small><textarea id="blockers" rows="2"></textarea></label>
+    <label>Next action <textarea id="nextAction" rows="2"></textarea></label>
+    <label>Relevant files <small>one relative path per line</small><textarea id="files" rows="2"></textarea></label>
+    <fieldset><legend>Git metadata (manual)</legend>
+      <div class="row"><label>Branch <input id="branch"></label><label>HEAD commit <input id="head"></label></div>
+      <label>Staged paths <textarea id="staged" rows="1"></textarea></label>
+      <label>Modified paths <textarea id="modified" rows="1"></textarea></label>
+      <label>Untracked paths <textarea id="untracked" rows="1"></textarea></label>
+      <label>Compare with current Git (optional): current HEAD <input id="curHead" placeholder="paste `git rev-parse HEAD` to check staleness"></label>
+    </fieldset>
+  </section>
+  <section id="out">
+    <div class="row"><span id="state" class="badge">—</span><span id="budgetText"></span></div>
+    <div class="meter"><div id="budget"></div></div>
+    <label>Max Markdown size <select id="max"><option value="4000">4,000 chars (default)</option><option value="8000">8,000 chars (max)</option></select></label>
+    <ul id="checks"></ul>
+    <h2>Markdown preview</h2>
+    <pre id="preview"></pre>
+    <div class="row"><button id="copyMd" type="button">Copy Markdown</button><button id="dlMd" type="button">Download HANDOFF.md</button><button id="dlJson" type="button">Download handoff.json</button></div>
+    <h2>Continuation prompt</h2>
+    <label>Target <select id="target"><option value="codex">Codex</option><option value="claude">Claude Code</option></select></label>
+    <pre id="resume"></pre>
+    <div class="row"><button id="copyPrompt" type="button">Copy prompt</button></div>
+    <p class="note small">Staleness compares branch, HEAD and changed-path lists only; it cannot detect every content change and is not full repository verification. Secret detection is heuristic and incomplete.</p>
+  </section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

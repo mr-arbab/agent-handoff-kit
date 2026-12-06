@@ -1,0 +1,15 @@
+{
+  "objective": "Add rate limiting to the /api/export endpoint (synthetic example)",
+  "completed": [
+    { "text": "Token-bucket limiter module written", "evidence": "src/limiter.js committed; unit tests in test/limiter.test.js pass" },
+    { "text": "Wired limiter into export route" }
+  ],
+  "decisions": ["In-memory buckets for now; Redis deferred until multi-instance deploy"],
+  "tests": [
+    { "command": "npm test -- limiter", "result": "pass", "evidence": "12 passed, 0 failed (local run)" },
+    { "command": "npm run test:e2e", "result": "not-run" }
+  ],
+  "blockers": ["E2E suite needs a seeded database not available in this session"],
+  "nextAction": "Run npm run test:e2e against a seeded DB, then add a 429 response test for /api/export",
+  "files": ["src/limiter.js", "src/routes/export.js", "test/limiter.test.js"]
+}
