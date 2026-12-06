@@ -2,7 +2,7 @@
 
 **Start in Claude. Continue in Codex.** A small, evidence-based toolkit by [PhynixClub](https://joinphynixclub.com) for moving work between coding agents without rediscovering the repository. Node 20+, zero dependencies, zero AI APIs, no telemetry.
 
-[Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Online viewer](https://mr-arbab.github.io/agent-handoff-kit/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md)
+[Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Online viewer](https://mr-arbab.github.io/agent-handoff-kit/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md) · [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/5273cd8d-0aa7-44ff-9744-2d16200c51b4)
 
 ## Quick start
 

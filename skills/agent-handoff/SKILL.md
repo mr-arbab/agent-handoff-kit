@@ -5,7 +5,7 @@ description: Create or resume an evidence-based handoff so work can move between
 
 # Agent Handoff
 
-Toolkit: `bin/handoff.mjs` (Node 20+, no dependencies). [Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Browser builder](https://mr-arbab.github.io/agent-handoff-kit/) · [Published skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md)
+Toolkit: `bin/handoff.mjs` (Node 20+, no dependencies). [Repository](https://github.com/mr-arbab/agent-handoff-kit) · [Browser builder](https://mr-arbab.github.io/agent-handoff-kit/) · [Published skill](https://raw.githubusercontent.com/mr-arbab/agent-handoff-kit/main/skills/agent-handoff/SKILL.md) · [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/5273cd8d-0aa7-44ff-9744-2d16200c51b4)
 
 ## Create a handoff
 
